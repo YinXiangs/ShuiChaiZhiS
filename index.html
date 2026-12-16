@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#03254b">
+  <title>风格化水材质 · UE 5.6 工程下载 | Tideform</title>
+  <meta name="description" content="下载 Unreal Engine 5.6 风格化水材质工程。探索海洋、河流与瀑布材质、5 套风格预设和 9 张项目地图。">
+  <link rel="icon" href="./images/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./images/ocean.webp" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./package.js"></script>
+  <script defer src="./download.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2.5-10-1v14c4-1.5 8-1 10 1 2-2 6-2.5 10-1V5c-4-1.5-8-1-10 1Zm0 0v14"/></symbol>
+    <symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m0 11-6.8-4"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5ZM3.4 7.2 12 12l8.6-4.8M12 12v9.5"/></symbol>
+    <symbol id="archive" viewBox="0 0 24 24"><path d="M13.5 2H5.8A1.8 1.8 0 0 0 4 3.8v16.4A1.8 1.8 0 0 0 5.8 22h12.4a1.8 1.8 0 0 0 1.8-1.8V8.5L13.5 2ZM13.5 2v6.5H20M9.5 2v1m0 3v.5m0 3v.5m-1.4 6.8h2.8v-3.6H8.1z"/></symbol>
+    <symbol id="disk" viewBox="0 0 24 24"><path d="m2.3 13.3 3-8a2 2 0 0 1 2-1.3h9.4a2 2 0 0 1 2 1.3l3 8M4 12h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2Zm2.5 4h.1m3.4 0h.1"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V4a1 1 0 0 1 1-1h5m6 0h5a1 1 0 0 1 1 1v5m0 6v5a1 1 0 0 1-1 1h-5m-6 0H4a1 1 0 0 1-1-1v-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8Z"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5.5 5.5L20 6.8"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15.5 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8.5a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="M10 13.8a4.7 4.7 0 0 0 6.7.1l3.3-3.4a4.6 4.6 0 1 0-6.6-6.4l-1.8 1.8M14 10.2a4.7 4.7 0 0 0-6.7-.1L4 13.5a4.6 4.6 0 1 0 6.6 6.4l1.8-1.8"/></symbol>
+  </svg>
+  <div class="stage" aria-hidden="true">
+    <img src="./images/ocean.webp" class="scene active" alt="" fetchpriority="high">
+    <img src="./images/river.webp" class="scene" alt="" fetchpriority="low">
+    <img src="./images/falls.webp" class="scene" alt="" fetchpriority="low">
+  </div>
+  <div class="page">
+    <header>
+      <div class="brand"><img src="./images/mark.svg" alt="" width="46" height="40">Tideform</div>
+      <nav aria-label="辅助功能">
+        <button data-open="guide" aria-haspopup="dialog"><svg><use href="#book"/></svg>使用指南</button>
+        <span class="divider"></span>
+        <button data-open="sharing" aria-haspopup="dialog"><svg><use href="#share"/></svg>分享<span class="wide">页面</span></button>
+      </nav>
+    </header>
+
+    <main>
+      <div class="intro">
+        <div class="eyebrow" lang="en">Stylized Water Material</div>
+        <h1>风格化水材质</h1>
+        <p class="summary">海洋、河流与瀑布材质，<span>包含 5 套风格预设和 9 张地图。</span></p>
+        <ul class="meta" aria-label="工程信息">
+          <li><svg><use href="#cube"/></svg><span class="long-engine">Unreal Engine 5.6</span><span class="short-engine">UE 5.6</span></li>
+          <li><svg><use href="#archive"/></svg><span data-field="type">RAR</span></li>
+          <li><svg><use href="#disk"/></svg><span data-field="size"></span></li>
+        </ul>
+        <div class="actions">
+          <button type="button" class="primary" id="get" disabled>
+            <svg><use href="#download"/></svg><span>下载工程包</span>
+          </button>
+          <button type="button" class="secondary" data-open="details" aria-haspopup="dialog"><svg><use href="#layers"/></svg>工程内容</button>
+        </div>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+        <noscript>请启用 JavaScript 后刷新页面，以下载完整工程包。</noscript>
+      </div>
+    </main>
+
+    <footer>
+      <div class="thumbs" role="group" aria-label="切换背景插画">
+        <button data-scene="0" aria-label="海洋" aria-pressed="true"><img src="./images/ocean.webp" alt=""></button>
+        <button data-scene="1" aria-label="河流" aria-pressed="false"><img src="./images/river.webp" alt=""></button>
+        <button data-scene="2" aria-label="瀑布" aria-pressed="false"><img src="./images/falls.webp" alt=""></button>
+      </div>
+      <button class="view" data-open="art" aria-haspopup="dialog" aria-label="查看场景插画">
+        <span class="caption"><span id="scene-name">海洋</span><span class="dot">·</span>场景插画</span>
+        <span class="circle"><svg><use href="#expand"/></svg></span>
+      </button>
+    </footer>
+  </div>
+
+  <dialog id="details" aria-labelledby="details-title">
+    <div class="panel">
+      <button class="close" aria-label="关闭" data-close><svg><use href="#close"/></svg></button>
+      <h2 id="details-title">工程内容</h2>
+      <div class="project">
+        <img src="./images/project.png" alt="工程内自带的编辑器缩略图" width="72" height="72">
+        <div><strong data-field="name"></strong><p>Unreal Engine 5.6 · <span data-field="size"></span></p></div>
+      </div>
+      <dl>
+        <div><dt>水体材质</dt><dd>海洋、河流、瀑布、水下后处理和水面波纹。</dd></div>
+        <div><dt>风格预设</dt><dd>Classic、Fantasy、Lightweight、Pirate、Retro。</dd></div>
+        <div><dt>蓝图与特效</dt><dd>水体和河流蓝图，水雾、飞溅与涟漪特效。</dd></div>
+        <div><dt>9 张地图</dt><dd>启动地图、5 张风格演示地图、1 张总览地图和 2 张教程地图。</dd></div>
+      </dl>
+      <p class="fine">首页为场景插画，工程实际效果请在虚幻编辑器中查看。</p>
+      <div class="hash"><div><label for="sha">文件校验值 · SHA-256</label><button class="text" data-copy="sha"><svg><use href="#copy"/></svg><span>复制</span></button></div>
+      <textarea id="sha" rows="2" readonly spellcheck="false" dir="ltr"></textarea></div>
+    </div>
+  </dialog>
+
+  <dialog id="guide" aria-labelledby="guide-title">
+    <div class="panel">
+      <button class="close" aria-label="关闭" data-close><svg><use href="#close"/></svg></button>
+      <h2 id="guide-title">使用指南</h2>
+      <ol class="steps">
+        <li><h3>下载并解压</h3><p>点击「下载工程包」，保持页面打开。下载时可在当前页面暂停和继续。浏览器将保存一个 <span data-field="type"></span> 文件，请将它完整解压到本地。</p></li>
+        <li><h3>打开 UE 5.6 工程</h3><p>安装 Unreal Engine 5.6，双击解压目录中的 <code>风格化水材质.uproject</code>。首次打开时请等待着色器编译完成。</p></li>
+        <li><h3>浏览预设和地图</h3><p>在内容浏览器中打开 <code>Content/SoStylized/Maps/Water</code>，双击 <code>Overview_Water</code> 查看总览，或打开 <code>Tutorial_Rivers</code> 学习河流的使用方式。</p></li>
+      </ol>
+      <div class="note">使用其他工程时，可选中需要的资源，右键选择「资产操作」中的「迁移」，再选择目标工程的 Content 目录。</div>
+    </div>
+  </dialog>
+
+  <dialog id="sharing" aria-labelledby="share-title">
+    <div class="panel">
+      <button class="close" aria-label="关闭" data-close><svg><use href="#close"/></svg></button>
+      <h2 id="share-title">分享页面</h2>
+      <p id="share-hint">复制此链接，分享风格化水材质工程的下载页。</p>
+      <div class="url-box"><svg><use href="#link"/></svg><input type="text" id="url" aria-label="下载页链接" readonly></div>
+      <button class="primary" data-copy="url"><svg><use href="#copy"/></svg><span>复制链接</span></button>
+    </div>
+  </dialog>
+
+  <dialog id="art" aria-label="场景插画大图">
+    <button class="close circle" aria-label="关闭大图" data-close><svg><use href="#close"/></svg></button>
+    <img src="./images/ocean.webp" alt="海洋场景插画">
+    <div class="art-controls" role="group" aria-label="切换插画">
+      <button data-scene="0" aria-pressed="true">海洋</button>
+      <button data-scene="1" aria-pressed="false">河流</button>
+      <button data-scene="2" aria-pressed="false">瀑布</button>
+    </div>
+  </dialog>
+  <input type="file" id="pick" multiple hidden aria-label="选择全部分片">
+</body>
+</html>
